@@ -1,0 +1,6 @@
+*.o
+*.elf
+*.rom
+*.bin
+build/
+.DS_Store
