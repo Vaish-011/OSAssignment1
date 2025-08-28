@@ -1,3 +1,7 @@
+process_log.txt
+*.o
+*.exe
+
 *.o
 *.elf
 *.rom
